@@ -1,0 +1,63 @@
+attack_type_distribution:
+  Cross-Site Scripting (XSS): 15
+  DDoS: 15
+  Malware: 15
+  Man-in-the-Middle: 15
+  Phishing: 15
+  Ransomware: 15
+  SQL Injection: 15
+  Session Hijacking: 15
+  Social Engineering: 15
+  Trojan Horse: 15
+inference_timestamp: '2025-10-26T01:07:07.232868'
+model_version: xgboost
+prediction_week: '2025-11-09T00:00:00+00:00'
+regional_distribution:
+  0: 10
+  1: 10
+  2: 10
+  3: 10
+  4: 10
+  5: 10
+  6: 10
+  7: 10
+  8: 10
+  9: 10
+  10: 10
+  11: 10
+  12: 10
+  13: 10
+  14: 10
+risk_distribution:
+  Low: 150
+summary_statistics:
+  avg_predicted_count: !!python/object/apply:numpy.core.multiarray.scalar
+  - &id001 !!python/object/apply:numpy.dtype
+    args:
+    - f4
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - !!binary |
+    o/qQPw==
+  high_risk_count: 0
+  high_risk_percentage: 0.0
+  low_risk_count: 150
+  max_predicted_count: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    0bs8QA==
+  medium_risk_count: 0
+  min_predicted_count: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    M3t7Pw==
+  total_predictions: 150

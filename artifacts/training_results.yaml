@@ -1,0 +1,78 @@
+best_model: xgboost
+best_score: 0.05808556327971051
+feature_columns:
+- avg_population_density
+- avg_elevation
+- avg_temperature
+- avg_humidity
+- avg_rainfall
+- avg_aqi
+- avg_traffic_flow
+- year
+- week_of_year
+- month
+- quarter
+- sin_week
+- cos_week
+- sin_month
+- cos_month
+- lag_1
+- lag_2
+- lag_4
+- lag_1_zero
+- lag_2_zero
+- lag_4_zero
+- lag_zero_streak
+- rolling_mean_3
+- rolling_std_3
+- rolling_max_3
+- rolling_mean_6
+- rolling_std_6
+- rolling_max_6
+- rolling_mean_12
+- rolling_std_12
+- rolling_max_12
+- previous_week_zero
+- attack_rate
+- attack_rate_lag_1
+- attack_rate_lag_2
+- attack_rate_lag_4
+- attack_rate_rolling_mean_3
+- attack_rate_rolling_mean_6
+- attack_rate_rolling_mean_12
+- is_holiday_week
+- is_major_event_week
+- extreme_temperature
+- high_rainfall
+- poor_air_quality
+- high_traffic
+- high_population_density
+model_metrics:
+  lightgbm:
+    model_path: artifacts\models\lightgbm.joblib
+    model_type: LightGBM
+    train_deviance: 10.17911427490214
+    train_mae: 0.040509918892244985
+    train_rmse: 0.06674487667272223
+    val_deviance: 6.049185457601209
+    val_mae: 0.06448240948217977
+    val_rmse: 0.11278026889906671
+  poisson_glm:
+    model_path: artifacts\models\poisson_glm.joblib
+    model_type: Poisson GLM
+    train_deviance: 10048.992525142146
+    train_mae: 1.9239518669258082
+    train_rmse: 2.387134252789938
+    val_deviance: 2366.7448842522635
+    val_mae: 2.009750544743072
+    val_rmse: 2.4459808620136334
+  xgboost:
+    model_path: artifacts\models\xgboost.joblib
+    model_type: XGBoost
+    train_deviance: 1.5983430625496955
+    train_mae: 0.02284712900989228
+    train_rmse: 0.03283786270075818
+    val_deviance: 5.6550075902466865
+    val_mae: 0.05808556327971051
+    val_rmse: 0.11274003117775247
+training_date: '2025-10-26T01:08:26.958479'

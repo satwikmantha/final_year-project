@@ -1,0 +1,67 @@
+# Spatial-Temporal Attack Forecasting Pipeline Configuration
+
+# Data Processing Parameters
+data:
+  input_file: "Location_Intelligence_Cybersecurity_2025_date_time_separated.csv"
+  output_dir: "artifacts"
+  timezone: "UTC"
+  aggregation_unit: "week"  # week, day, hour
+  
+# Spatial Clustering Parameters
+clustering:
+  algorithm: "hdbscan"  # hdbscan, dbscan, kmeans
+  min_cluster_size: 20
+  min_samples: 10
+  eps: 0.01  # for DBSCAN
+  n_clusters: 15  # for KMeans fallback
+  distance_metric: "haversine"
+  
+# Feature Engineering Parameters
+features:
+  lag_periods: [1, 2, 4]  # weeks
+  rolling_windows: [3, 6, 12]  # weeks
+  temporal_features: true
+  cyclical_encoding: true
+  external_data: false  # set to true if external datasets available
+  
+# Model Training Parameters
+models:
+  validation_splits: 3
+  test_size: 0.2
+  random_state: 42
+  
+  # Poisson GLM
+  poisson_glm:
+    alpha: 0.1
+    max_iter: 1000
+    
+  # XGBoost
+  xgboost:
+    n_estimators: 500
+    learning_rate: 0.1
+    max_depth: 6
+    subsample: 0.8
+    colsample_bytree: 0.8
+    objective: "poisson"
+    
+  # LSTM
+  lstm:
+    sequence_length: 12
+    hidden_units: 64
+    dropout: 0.2
+    epochs: 100
+    batch_size: 32
+    early_stopping_patience: 10
+    
+# Risk Tiering Parameters
+risk_tiers:
+  low_threshold: 5
+  medium_threshold: 15
+  high_threshold: 15
+  
+# Monitoring Parameters
+monitoring:
+  drift_threshold: 0.1
+  performance_window: 4  # weeks
+  alert_threshold: 0.8  # accuracy threshold
+

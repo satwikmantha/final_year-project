@@ -1,0 +1,2960 @@
+drift_detection:
+  drift_alert: true
+  drift_detection_date: '2025-10-26T01:07:06.921567'
+  drift_percentage: 32.35294117647059
+  drift_threshold: 0.1
+  feature_drift_details:
+    attack_rate_lag_1:
+      drift_detected: &id002 !!python/object/apply:numpy.core.multiarray.scalar
+      - &id003 !!python/object/apply:numpy.dtype
+        args:
+        - b1
+        - false
+        - true
+        state: !!python/tuple
+        - 3
+        - '|'
+        - null
+        - null
+        - null
+        - -1
+        - -1
+        - 0
+      - !!binary |
+        AA==
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - &id001 !!python/object/apply:numpy.dtype
+        args:
+        - f8
+        - false
+        - true
+        state: !!python/tuple
+        - 3
+        - <
+        - null
+        - null
+        - null
+        - -1
+        - -1
+        - 0
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    attack_rate_lag_2:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    attack_rate_lag_4:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    attack_rate_rolling_mean_12:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    attack_rate_rolling_mean_3:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    attack_rate_rolling_mean_6:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    extreme_temperature:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        suqRnFOFuz8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        b2xCfiLT0z8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        sOqRnFOFuz8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        lNa9JoOI5j8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    high_population_density:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        1SM5pwq3wT8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        fT4ZRN0Z1j8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        1CM5pwq3wT8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        6HZjiRgU2T8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    high_rainfall:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    high_traffic:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        l7g5KtqRwT8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        b+z/7lMG1j8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        mLg5KtqRwT8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        OAZC62W42T8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    is_holiday_week:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    is_major_event_week:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    is_test:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        6AKPDUY/rD8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        vPfWXJI5zT8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        4AKPDUY/rD8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        A+0jLO747z8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    lag_1:
+      drift_detected: &id004 !!python/object/apply:numpy.core.multiarray.scalar
+      - *id003
+      - !!binary |
+        AQ==
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        qB0uV4Ne1D8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        5RvsHi7y4T8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        vuxgPlqB0T8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        ABbZ4fHwbz8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    lag_1_zero:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        2uPDngkH5z8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        YnBrusO/3D8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        TTh4wuzx0T8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AHlsmRM6Zz8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    lag_2:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        KVrLD8iQ1D8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        TgX7rhkB4j8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        mClkn42s0T8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AJDrNhdLbD8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    lag_2_zero:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        wxkFRY+55j8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        5l1oHoYJ3T8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        esz1deGM0j8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        ANhCTHiNXT8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    lag_4:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        hU/JeEj41D8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        12ppoT0f4j8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        WCAyo4AF0j8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAjtTcb0ZT8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    lag_4_zero:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        loWHkZoe5j8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        zW1F1GCR3T8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        1fTw3MrC0z8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AEgCNyzLRj8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    lag_zero_streak:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        j2HNT5ynPEA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        7Ulvb1APOkA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        J/OSTDZD4z8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        Oeo/i3/VFz0=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAADAS0A=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        3SzS6oJhJ0A=
+    poor_air_quality:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        9BUcEYP6yD8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        BkvLrWJd2T8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        9BUcEYP6yD8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        8BOYLkwltT8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    previous_week_zero:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        2uPDngkH5z8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        YnBrusO/3D8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        TTh4wuzx0T8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AHlsmRM6Zz8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_max_12:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_max_3:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_max_6:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_mean_12:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_mean_3:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_mean_6:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_std_12:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_std_3:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    rolling_std_6:
+      drift_detected: *id002
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    split_0:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        JUF7p7Yv0T8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        QB80JJhd3D8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        JkF7p7Yv0T8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        ADgsEUQEdD8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    split_1:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        GPs7CzoB0T8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        Kpv0IyBF3D8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        GPs7CzoB0T8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        APOzEAO4dj8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+    split_2:
+      drift_detected: *id004
+      hist_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        H3N9XTij0D8=
+      hist_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        2443iXgS3D8=
+      ks_statistic: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        HnN9XTij0D8=
+      p_value: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AGfievY4fT8=
+      recent_mean: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+      recent_std: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAAAAA=
+  features_with_drift: 11
+  total_features_checked: 34
+  window_size_weeks: 4
+evaluation_date: '2025-10-26T01:07:06.921567'
+model_evaluations:
+  lightgbm:
+    attack_metrics:
+      Cross-Site Scripting (XSS):
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          CbUgl3nUmj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          OFamgfNo+z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          q+EuXxmVsD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          fCKwlQLJwj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          +u5VimaA7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          TqEDD2qRrT8=
+      DDoS:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          5u10/0R0kD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          QG1ZosKB9D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XylSP1aRtD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          pNsKouatrT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          4mbPr9qp7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kgWYORmXoD8=
+      Malware:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          a8AtPusujz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Ht/fZPCP8j8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          L4UdMzPYrD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          05AXIccEpD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9PQF0VDK7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          k8aCzD59nT8=
+      Man-in-the-Middle:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          sgUIK/8dkT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AO9Sv3JV9D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          gVvzwymLsj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GVl5axiisj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          CBhAw6Sw7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          buPRxqWQoj8=
+      Phishing:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          2UQBQ4ABlD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          JFlv3+q+8z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ehWRjp0WsT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GaZI3SAByD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          U+tLTmY47z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          SxwLTZRHsD8=
+      Ransomware:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          bMjQzXoqkz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Yzt8U8sn9z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XFjucvNuvT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          vWTvDfkzsT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          RUr5+6+b7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1mZqDjxgoz8=
+      SQL Injection:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          bYDNpo98kD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ZvsMCVXU8z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          j++1BSguuD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          8IzabNSBqD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          HheARdu77z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1KYYOKKbnz8=
+      Session Hijacking:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          RV2HGXzWlT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          NVGb4G769j8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          +jERtUYysD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GV4/lzBb1z8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          HRms4RuW7j8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          o8SctWIktD8=
+      Social Engineering:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kNuNbYT7iz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          W0ViGZHC8j8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          sRTPTFERqT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          D50TELyzoD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          /pJxQQ/r7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          xdLTz6kilj8=
+      Trojan Horse:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          YN6LyqSxkz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0dxH6/sJ9z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qkO3MES1tT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          UiqLfUr8uj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          QPllN7Bp7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          pzzCvgwkqD8=
+    evaluation_date: '2025-10-26T01:07:06.450688'
+    model_name: lightgbm
+    overall_metrics:
+      mae: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        xpQaGV/Ikj8=
+      mape: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        +nQo7FaB9T8=
+      mase: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        00FHhUsFsj8=
+      poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        z7OeRXj08T8=
+      r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        CRNEud6C7z8=
+      rmse: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        sTxMZL8CqD8=
+    region_metrics:
+      region_0:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          G3Fq4Jjbhz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          MsvW9/kN8D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          5ntWNmxisz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          6vlWWPrHkD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          5RCs5nnX7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          TvRd7gExkz8=
+      region_1:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          yodIHAqjmj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          niWE4sc6/D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          k6jXK01fsz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          vc6EHOfSuj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          M0otaUNh7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          BRVEhcOJrj8=
+      region_10:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          g4CgqEQGmz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          UFSsUUq7+z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          pKImYxTSsj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          zJ/AmpGa2T8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          /8CbL0LA7j8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          /E35Z02Jtj8=
+      region_11:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          xpum9E09jT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Jmaq/ljf8D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          6nN/qXTAsD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          KKS6NGYOmD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          fDaJqaLQ7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qoitZYlzmz8=
+      region_12:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          cGEVu3M6kz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Up7dTS6y9z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          dNfGDrLZtT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kROay3lmqD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Im+F+M6V7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          40haVXHxoj8=
+      region_13:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          2WoE+AkUkz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7asTCqEU9z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          xB8G0g1zqj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          6PAo0IR8oz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          g2z3YGXL7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          3di4LC2Mnz8=
+      region_14:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          wQg2YOinhj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XmmZ6+LA6z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XL4Jd1lroz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          SLYNFQlViT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7ANZPtDn7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kEW8sWy8lD8=
+      region_2:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          CHG/n+E+jz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          tmzGgkIw9T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          aaRWikgEtD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1w76g8Polj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          KTgCrXzC7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          i1BVaD1Umj8=
+      region_3:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          dbTXr03ymT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          yIqtWj+y+T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          08Q1QSNTtD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Yb1zEG/hxj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          aKPy1bPs7j8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          RGfB4GvZtD8=
+      region_4:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          tSdF8SXkmD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          +7Z+BFP09z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Aa4ONjPNsD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          5JZWlMubsT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          oaBvkoWb7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          wL057B8trD8=
+      region_5:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7tHz3/XMiD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          uBMwmpqC8D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          b2Fag0p0sD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          IeTS6AvOlz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          cfQbyfjS7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7UcOLOfrlj8=
+      region_6:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          nL6ttqDnjT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          lt0b1VP48z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kSxjvN3Wrj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          CigzBfTanD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          p5H6un/U7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          JNpeXJ5amD8=
+      region_7:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          A+qoKk0Whj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          6xuhMN+S7D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          bp4at+UBtz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kPWCpHNChz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ErlUlqbl7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          iLK3Q+6Skz8=
+      region_8:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          rWnll23Blj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          T7HdHLj2+T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Jt2NZOGmuD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9F1EGjGXsz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          tqGj7Tut7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qacYk1NIpD8=
+      region_9:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          akH1actolD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          uP4Rqwtv9T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7NGNpYbHuz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          cHkJHgT2sT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          K0bIu6ZB7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          S1Hbu2gNrj8=
+    risk_accuracy:
+      overall_accuracy: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      tier_accuracies:
+        Low: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAAAAA8D8=
+    test_samples: 875
+  poisson_glm:
+    attack_metrics:
+      Cross-Site Scripting (XSS):
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          3rp4L5731T8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          8ubDGu4hN0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          jMpYpWon6z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          e73zZUfgK0A=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          YAoWuqyqo78=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Ruqhl4Qt3j8=
+      DDoS:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          fTEe7SQKzz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ziic1XeRM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7t4yFFdm8z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          lFoGHLjBGEA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          wNvc8jJLn78=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          MQTKbomH1D8=
+      Malware:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          mjw/fqQO0T8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          hsxuBFV3NEA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          g5aO6UmO7z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          31A6ESPZG0A=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ALS9V8qWZ78=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          zCZe9dvM1j8=
+      Man-in-the-Middle:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          YPTlfLSq0D8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          4CXjadwQNEA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          aHNOh0MO8j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          H6O5AehPJEA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          gCPQ4AeOgL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          V4byJVqs1z8=
+      Phishing:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          CeImVxpC0j8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          oVSq6ffyNEA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          exeN/+ww7z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          FiBw/XwyI0A=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AACtJcRODL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          hFVOpPoS2j8=
+      Ransomware:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          aFAMKQ/fzj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          4iBheI1PM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          dCsXpGu09z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          aNWUkQONHUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          wKnbtF1sob8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          N6GDeqdB1j8=
+      SQL Injection:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          PS5YCV2ozj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          pcO40cpAM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          capAbXd79j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          JJAWe+jAHUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ILEBQEkoo78=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qUFBysAP1j8=
+      Session Hijacking:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          JqSlEjTn0T8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          C0SiY9D1NEA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          sOaoG2uO6j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          L8v8pUViIkA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AADUNxc2074=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          pgreUkb11z8=
+      Social Engineering:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          C5RJbnAo0j8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          EcLgYT+xNEA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Sj93DTpE8D8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          IoB2QzB+JUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AKAyu/6MIb8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          TRnKDX9d2z8=
+      Trojan Horse:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          tjeLkB2Pzz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          X6nebgOJM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ndGpv7Fk8T8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          eL/LI8QuIUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          gC2ioNzzmL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7zltrweM1j8=
+    evaluation_date: '2025-10-26T01:07:06.565528'
+    model_name: poisson_glm
+    overall_metrics:
+      mae: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        NIBbspwz0T8=
+      mape: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        MAgFFv1iNEA=
+      mase: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        Wtec7/SA8D8=
+      poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        gFLqQcmMVkA=
+      r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AIgYjwp4Z78=
+      rmse: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        A/xPD71R2D8=
+    region_metrics:
+      region_0:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          z+nX6HMDzD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          h9U0WD2vMkA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          +G0vLc7C9j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          LCqOwp+sD0A=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          4AAAxwu8vb8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          NoL+32oE0j8=
+      region_1:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Nl2/T4UL0z8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AOn60d9YNUA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ILaKoqqz6z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          icTLCWpvIEA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          APocHfFsYb8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qVgYH6dz2z8=
+      region_10:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XMtwT1Xr0j8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0NkthCIYNUA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ZWTvQBJa6j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qgpzcGYWJUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AOhZkvfHRr8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GQ6yOySH3D8=
+      region_11:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0MHU193r0D8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          FIplcQVjNEA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          v8ij3Jhj8z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          KClU3H1fFEA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          APJPa/xccL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          FeeTdNib1j8=
+      region_12:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          oZP8I3Wtzz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          winB1SjBM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ViVbd6X/8T8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1K/W4qcqEEA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          QJad6EYZlr8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          vC6nJVAF1T8=
+      region_13:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          bz2zRI1n0j8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          sMz4kMZANUA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          n2abk+yD6T8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GRNvI9OHGkA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ALgua6yRUb8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          u27ow1+e2D8=
+      region_14:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          I3sHktDS0T8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          rC8Z8+fpNEA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ha7D1feN7j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          lhsOq9ypE0A=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAA0kfpV4b4=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9UdkRfvZ1z8=
+      region_2:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Z97ZZtjEzT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          FHjsF3kyM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          epLjoRoS8z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          EoKrLBAcB0A=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          4ONt7sCjrL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          TLbQdZSD0z8=
+      region_3:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          UmHW0QRW0z8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qL4tbnZqNUA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7w8DjQdL7j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GBwzyBOZGUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ALQbq+hpZ78=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          vZZ8kkl53D8=
+      region_4:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AIwQPkD71D8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          PfE/rzEYNkA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          zYnJUzBT7D8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          BBeMHnwFIkA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ANSaXj2fiL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          reshZxH+3z8=
+      region_5:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          MhB2c4MZzj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          UnUwujJLM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          hBn900/48z8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          DbEDZjPxE0A=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          oBtfZEuuqL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          rxHRkobI0z8=
+      region_6:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          lQARBtrHzz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0sy8Ad7IM0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          TcQgawxj8D8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Mqyd4Oh8FUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          QFj0zDzPlL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          pDTpmV0Z1T8=
+      region_7:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          FEX/lU8izT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ppO9dUanMkA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9efp5hJZ/j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9tMm6iqnEEA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          8CUOjfpYsb8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          6a/XVjJK1j8=
+      region_8:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          NQ99mvvp0j8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AG5aH/SMNUA=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ziWyPHt99D8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qwnYI5DTIUA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAqq92/Wb78=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          iujG37BF2T8=
+      region_9:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          LIuLhJBh0D8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          2JBL6aO0M0A=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          bX2hQuhL9j8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Fh0fJ1JAFEA=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ADbFGrlUjL8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          J9XbLlHQ2D8=
+    risk_accuracy:
+      overall_accuracy: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      tier_accuracies:
+        Low: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAAAAA8D8=
+    test_samples: 875
+  xgboost:
+    attack_metrics:
+      Cross-Site Scripting (XSS):
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          u9e97jWxkj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          fz1r5MXx8z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          VlVVVQ0bpz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          b8dVm+1Qsz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          47mEX4TE7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          emSlBiMwpD8=
+      DDoS:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          zczMTPPOhj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          +PG2k2zo7D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAILCCrD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          /1QxBhFGmj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          yRzH5H3a7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          LMMvCOnklT8=
+      Malware:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          whT5rLfzij8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          azXSOYG37z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          mZmZGT3uqD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          JOJs1RxtnT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Xt1a427X7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          EbM8EHGimT8=
+      Man-in-the-Middle:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7MRO7Etbij8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0A175XfP7D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ////P5KNrD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          PBiojn8ZrD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0nV/cJ+57z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          mONXPLJ7oT8=
+      Phishing:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kMH5GGa1kT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          wH55wHyd8j8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          rKqqao5Arj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9lWYPBb10D8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          SQ1UkLYG7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0cnkF4Axsj8=
+      Ransomware:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9AV9QVsykD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Wlja37Vv8T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          bdu2bZ7fuD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ygndhmCcsz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          WlD+Bg5x7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          INTh4jEhpz8=
+      SQL Injection:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XXTRRbhbiz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          4w+hkbqw6z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          q6qqqg8QtD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1QrN2Lv6tz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GGNOzzE+7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          6AwNzganqj8=
+      Session Hijacking:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          S1aykr3zlT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          7gQrjKEW9z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Z2ZmZvlHsD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          yiZj2OFD5D8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          rM99OVjK7T8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Ky7/958uuT8=
+      Social Engineering:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1pQ1ZbECiT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          cU7/pGRX7z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qqqq6r5npj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          gsPl618GoD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Y96Pj3Xn7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          h869an/2lz8=
+      Trojan Horse:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          tpvlSURKiT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          fjAuM1pT7T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0UUXXWjgqz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          CL0bHqiqpz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          MbL3Zbi37z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          4SD9zoW9oD8=
+    evaluation_date: '2025-10-26T01:07:06.753695'
+    model_name: xgboost
+    overall_metrics:
+      mae: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        mKXe1R9Ijj8=
+      mape: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        449XM6zE8D8=
+      mase: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        zmI6i54NrT8=
+      poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        Rmw7D9hK9T8=
+      r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        5en/KRJy7z8=
+      rmse: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        qJ+h3l2SqT8=
+    region_metrics:
+      region_0:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          DL3QC7VDgz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          8ZmM3miU6T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          MzMzMwZOrz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Ar/XDiRajT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1G9iVGXZ7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          upeKvTq7kj8=
+      region_1:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAQAaDjz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          FnEIIUbj8D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XXTRRe3qpj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          gIkOyalvoz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          C3BeHbjD7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          n/zUMKHRoj8=
+      region_10:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAAIrtnD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          p2en8zqJ+z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          kiRJ0m0ltD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          /0vj/H005z8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          uYusnn++7T8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          8rUw0ItJvj8=
+      region_11:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          RhdddIFRgj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          DyAU/Twm5T8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          VlVVVWT9pD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          tAt0FcTegT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          VJJgi4ru7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          9/DQlJ2qkD8=
+      region_12:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          PQrXo9zihz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          2r1KXSz78D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          iy666LQkqz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          sR5uLzlIlj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          5Z/svxzZ7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          KJ3kakHtlj8=
+      region_13:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          UHHJECDNkT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          C+2OrzNo9D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          6aKLLtWtqD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          UL9Z+odxpD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          BmvXALrF7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          hQNzFCCaoD8=
+      region_14:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          VVVV1aolgz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Gg4pX73n5z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          27Zt221poD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          FfQPx4OSeT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          UoS5z9b07z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          BtijaQosjD8=
+      region_2:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          JWpXopbwhj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          NXXY27qO7z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          /////0BkrT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          3mVwyIGPhT8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1pd8YJbj7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          qdMfGN3kkT8=
+      region_3:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XUFMrnSZnT8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          yQuiCp+3/j8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          d3d3d6wvtz8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          GhnmbvRu0T8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          nxWXPzqK7j8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          1vlHRzFLuD8=
+      region_4:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          0V5Ce8WHmj8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          c31ARZcC9z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          mpmZGXLosT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          B9pKu9Vguj8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          xvAhazNk7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          T/753veKsT8=
+      region_5:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          C1nIQm4whD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          oFvR+NdP6D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          J3ZiJxzKqj8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          +uYYysuXij8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          b661YU/k7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          oOw8uoX5kT8=
+      region_6:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          jC666J4uhD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          mcYOvD4t6j8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAA4BPQpD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          rxtnsV1BiD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          XETkv4Ds7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          MThO8+xNkD8=
+      region_7:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          uB6F60E3fz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          uAqn52On4z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAAB1CsD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          LmKHIg15ez8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          5NS062vt7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          xOLHFqRvkD8=
+      region_8:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          fcu3fP8Iiz8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ElXrRaQf8D8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          chzHcb9JrT8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          Km140oUxmz8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          ayAJjlLj7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          b2NyfsHglz8=
+      region_9:
+        mae: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          EI31oenkiD8=
+        mape: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          vteAwz2a5z8=
+        mase: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAAB/xsD8=
+        poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          lcXU7+qxoD8=
+        r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          3HpkjrKd7z8=
+        rmse: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          sVzSgb2YpT8=
+    risk_accuracy:
+      overall_accuracy: !!python/object/apply:numpy.core.multiarray.scalar
+      - *id001
+      - !!binary |
+        AAAAAAAA8D8=
+      tier_accuracies:
+        Low: !!python/object/apply:numpy.core.multiarray.scalar
+        - *id001
+        - !!binary |
+          AAAAAAAA8D8=
+    test_samples: 875
+performance_summary:
+  average_metrics:
+    mae: !!python/object/apply:numpy.core.multiarray.scalar
+    - *id001
+    - !!binary |
+      kdN6gy/DuT8=
+    mape: !!python/object/apply:numpy.core.multiarray.scalar
+    - *id001
+    - !!binary |
+      /bWmCidfHkA=
+    mase: !!python/object/apply:numpy.core.multiarray.scalar
+    - *id001
+    - !!binary |
+      EX65JZ632D8=
+    poisson_deviance: !!python/object/apply:numpy.core.multiarray.scalar
+    - *id001
+    - !!binary |
+      q05SBF7iPkA=
+    r_squared: !!python/object/apply:numpy.core.multiarray.scalar
+    - *id001
+    - !!binary |
+      d6GRnX305D8=
+    rmse: !!python/object/apply:numpy.core.multiarray.scalar
+    - *id001
+    - !!binary |
+      tM9zekBYxD8=
+  best_model: xgboost
+  best_model_mae: !!python/object/apply:numpy.core.multiarray.scalar
+  - *id001
+  - !!binary |
+    mKXe1R9Ijj8=
+  total_models_evaluated: 3
+recommendations:
+- Model performance is good (MAE <= 2). Continue monitoring for drift.
+- Feature drift detected. Consider retraining the model with recent data.
